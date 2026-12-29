@@ -10,7 +10,6 @@ Originally created during the COVID-19 quarantine to keep my daughter company, K
 
 And yes, the irony of it being written in C (instead of C++) isn't lost on me...
 ![KuteSeePlusPlus Screenshot](images/KuteSeePlusPlus.png)
-
 ## Features
 
 - Animated eyes and pupils
