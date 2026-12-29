@@ -2,8 +2,6 @@
 
 A small animated desktop character (or screensaver) written in C using X11/Xlib.
 
-![KuteSeePlusPlus Screenshot](images/kutesee.png)
-
 Copyright (c) 2026 Mahmood Shakir Qasmi
 
 KuteSeePlusPlus displays a simple smiling face with animated eyes.
