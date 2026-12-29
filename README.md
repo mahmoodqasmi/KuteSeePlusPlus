@@ -126,7 +126,7 @@ make clean
 - Language: C
 - Graphics: X11 / Xlib
 - Math library: libm
-- Default resolution: 640x360
+- Default screen ratio: 16/9
 - Refresh interval: 100 milliseconds
 - Approximate refresh rate: 10 FPS
 - Window background: Light grey
