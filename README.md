@@ -1,6 +1,6 @@
 # KuteSeePlusPlus
 
-A small animated desktop character (or screensaver) written in C using X11/Xlib.
+A small animated desktop character (or screensaver depending on how you want to use it) written in C using X11/Xlib.
 
 ### Copyright (c) 2026 Mahmood Shakir Qasmi
 
