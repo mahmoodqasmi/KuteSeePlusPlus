@@ -143,7 +143,7 @@ The same source code is used on both platforms.
 
 ## License
 
-Specify your preferred license here.
+MIT License - please retain original attribution.
 
 ---
 
