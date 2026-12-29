@@ -130,7 +130,7 @@ make clean
 
 ## Portability
 
-The application is designed to compile on both:
+The application has been tested on both:
 
 - Debian GNU/Linux 13 (Trixie)
 - FreeBSD 15.2
