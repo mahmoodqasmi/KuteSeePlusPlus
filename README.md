@@ -8,7 +8,7 @@ KuteSeePlusPlus displays a simple smiling face with animated eyes inspired by th
 The pupils can either follow the mouse pointer or move autonomously depending on the mode selected.
 Originally created during the COVID-19 quarantine to keep my daughter company, KuteSeePlusPlus started out as a little animated companion with eyes that follow you around.
 
-And yes, the irony of it being written in C isn't lost on me...
+And yes, the irony of it being written in C (instead of C++) isn't lost on me...
 ![KuteSeePlusPlus Screenshot](images/KuteSeePlusPlus.png)
 
 ## Features
