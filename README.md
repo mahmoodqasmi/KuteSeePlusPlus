@@ -2,7 +2,7 @@
 
 A small animated desktop character (or screensaver) written in C using X11/Xlib.
 
-###Copyright (c) 2026 Mahmood Shakir Qasmi
+### Copyright (c) 2026 Mahmood Shakir Qasmi
 
 KuteSeePlusPlus displays a simple smiling face with animated eyes.
 The pupils can either follow the mouse pointer or move autonomously.
