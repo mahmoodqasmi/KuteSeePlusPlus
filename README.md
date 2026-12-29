@@ -2,7 +2,7 @@
 
 A small animated desktop character (or screensaver) written in C using X11/Xlib.
 
-![KuteSeePlusPlus Screenshot](kutesee.png)
+![KuteSeePlusPlus Screenshot](./kutesee.png)
 
 Copyright (c) 2026 Mahmood Shakir Qasmi
 
