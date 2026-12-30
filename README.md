@@ -70,7 +70,7 @@ Compile using GCC:
 
 ```sh
 gcc -Wall -Wextra -Wpedantic -O2 \
-    -o see see.c -lX11 -lm
+    -o kutesee kutesee.c -lX11 -lm
 ```
 
 ### FreeBSD 15.2
@@ -81,7 +81,7 @@ Compile using Clang:
 clang -Wall -Wextra -Wpedantic -O2 \
     -I/usr/local/include \
     -L/usr/local/lib \
-    -o see see.c -lX11 -lm
+    -o kutesee kutesee.c -lX11 -lm
 ```
 
 ## Running
@@ -89,7 +89,7 @@ clang -Wall -Wextra -Wpedantic -O2 \
 After compilation:
 
 ```sh
-./see
+./kutesee
 ```
 
 The application will open an X11 window.
@@ -101,7 +101,7 @@ Make sure you are running inside an active X11 session.
 Remove the compiled executable:
 
 ```sh
-rm -f see
+rm -f kutesee
 ```
 
 ## Building with Make
