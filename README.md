@@ -1,15 +1,15 @@
-# KuteSeePlusPlus
+# SeePlusPlus
 
 A small animated desktop character (or screensaver depending on how you want to use it) written in C using X11/Xlib.
 
 ### Copyright (c) 2026 Mahmood Shakir Qasmi
 
-KuteSeePlusPlus displays a simple smiling face with animated eyes inspired by the Macintosh Librarian's companion *Maccy*.
+SeePlusPlus displays a simple smiling face with animated eyes inspired by the Macintosh Librarian's companion *Maccy*.
 The pupils can either follow the mouse pointer or move autonomously depending on the mode selected.
-Originally created during the COVID-19 quarantine to keep my daughter company, KuteSeePlusPlus started out as a little animated companion with eyes that follow you around.
+Originally created during the COVID-19 quarantine to keep my daughter company, SeePlusPlus started out as a little animated companion with eyes that follow you around.
 
 And yes, the irony of it being written in C (instead of C++) isn't lost on me...
-![KuteSeePlusPlus Screenshot](images/KuteSeePlusPlus.png)
+![SeePlusPlus Screenshot](images/SeePlusPlus.png)
 ## Features
 
 - Animated eyes and pupils
@@ -70,7 +70,7 @@ Compile using GCC:
 
 ```sh
 gcc -Wall -Wextra -Wpedantic -O2 \
-    -o kutesee kutesee.c -lX11 -lm
+    -o see see.c -lX11 -lm
 ```
 
 ### FreeBSD 15.2
@@ -81,7 +81,7 @@ Compile using Clang:
 clang -Wall -Wextra -Wpedantic -O2 \
     -I/usr/local/include \
     -L/usr/local/lib \
-    -o kutesee kutesee.c -lX11 -lm
+    -o see see.c -lX11 -lm
 ```
 
 ## Running
@@ -89,7 +89,7 @@ clang -Wall -Wextra -Wpedantic -O2 \
 After compilation:
 
 ```sh
-./kutesee
+./see
 ```
 
 The application will open an X11 window.
@@ -101,7 +101,7 @@ Make sure you are running inside an active X11 session.
 Remove the compiled executable:
 
 ```sh
-rm -f kutesee
+rm -f see
 ```
 
 ## Building with Make
@@ -146,4 +146,4 @@ MIT License - please retain original attribution.
 
 ---
 
-Enjoy watching KuteSeePlusPlus!
+Enjoy watching SeePlusPlus!
