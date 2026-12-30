@@ -9,7 +9,7 @@ The pupils can either follow the mouse pointer or move autonomously depending on
 Originally created during the COVID-19 quarantine to keep my daughter company, SeePlusPlus started out as a little animated companion with eyes that follow you around.
 
 And yes, the irony of it being written in C (instead of C++) isn't lost on me...
-![SeePlusPlus Screenshot](images/SeePlusPlus.png)
+![SeePlusPlus Screenshot](images/KuteSeePlusPlus.png)
 ## Features
 
 - Animated eyes and pupils
