@@ -255,7 +255,7 @@ void draw_mode_text(Display *display, Window win, GC gc, char *modeText, int *mo
 }
 
 // --- Main program ---
-int main() {
+int main(void) {
     srand(time(NULL));  // Seed randomness for blinking and autonomous gaze
 
     // --- Connect to the X server ---
