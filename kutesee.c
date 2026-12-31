@@ -220,10 +220,12 @@ void draw_eyes(Display *display, Window win, GC gc, EyeState *state, struct time
 
         // Random blink trigger (~3% chance per frame)
         if (rand() % 100 < RANDOM_BLINK_CHANCE) {
+
             *state = STATE_BLINK;
-            blinkDuration_us = BLINK_MIN_US +
+
+            *blinkDuration_us = BLINK_MIN_US +
             rand() % (BLINK_MAX_US - BLINK_MIN_US + 1);
-            *blinkDuration_us = BLINK_MIN_US + rand() % BLINK_MAX_US;
+
             clock_gettime(CLOCK_MONOTONIC, blinkStart);
         }
     }
@@ -270,7 +272,7 @@ int main() {
                                     0, BlackPixel(display, screen), WhitePixel(display, screen));
 
     // --- Title and mode strings ---
-    const char *baseTitle = "SeePlusPlus";
+    const char *baseTitle = "KuteSeePlusPlus";
     const char *mode1Text = "Follow Me Around!";   // mouse mode
     const char *mode2Text = "Do Your Thing!"; // random gaze mode
 
@@ -289,7 +291,7 @@ int main() {
     // --- Create graphics context for drawing ---
     GC gc = XCreateGC(display, win, 0, NULL);
     unsigned long black = BlackPixel(display, screen);
-    unsigned long white = WhitePixel(display, screen);
+    //unsigned long white = WhitePixel(display, screen);
 
     // --- Background color setup ---
     Colormap colormap = DefaultColormap(display, screen);
