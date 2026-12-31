@@ -272,7 +272,7 @@ int main() {
                                     0, BlackPixel(display, screen), WhitePixel(display, screen));
 
     // --- Title and mode strings ---
-    const char *baseTitle = "KuteSeePlusPlus";
+    const char *baseTitle = "SeePlusPlus";
     const char *mode1Text = "Follow Me Around!";   // mouse mode
     const char *mode2Text = "Do Your Thing!"; // random gaze mode
 
